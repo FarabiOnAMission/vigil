@@ -1,0 +1,22 @@
+# Maven output
+/target/
+
+# IDE files
+/.idea/
+*.iml
+/.vscode/
+/.settings/
+/.classpath
+/.project
+
+# Live data belongs to one computer, never to Git
+/data/*
+!/data/.gitkeep
+
+# Leftovers of a crashed save
+*.tmp
+*.lock
+
+# Windows
+Thumbs.db
+desktop.ini

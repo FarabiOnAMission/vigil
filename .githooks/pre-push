@@ -1,0 +1,9 @@
+#!/bin/sh
+# Stops an accidental push to main from this laptop. GitHub's own protection is the real lock.
+while read local_ref local_sha remote_ref remote_sha; do
+  if [ "$remote_ref" = "refs/heads/main" ]; then
+    echo "Blocked: push a branch and open a pull request instead of pushing to main." >&2
+    exit 1
+  fi
+done
+exit 0
